@@ -1,0 +1,21 @@
+MY FAMILY - FINAL BUILD FIX
+
+تم إصلاح أسباب الفشل التي ظهرت في سجل Expo:
+1) إضافة utils/supabase.ts داخل المشروع.
+2) تضمين src/data وعدم استبعاده من EAS.
+3) استبدال الصور بصور PNG حقيقية ومربعة.
+4) تبسيط adaptiveIcon حتى لا يطلب ملفات إضافية.
+5) قصر المنصة على Android.
+6) جعل production يخرج APK قابلًا للتثبيت.
+
+قبل البناء على GitHub:
+- احذف ملف .env.local من المستودع إن كان موجودًا.
+- ارفع محتويات هذا المجلد كلها إلى جذر المستودع، وليس ملف ZIP نفسه.
+- وافق على استبدال الملفات المتطابقة.
+- تأكد أن utils/supabase.ts ظاهر في GitHub.
+- تأكد أن assets/icon.png و assets/android-icon-foreground.png ظاهران.
+
+ثم في Expo:
+Builds > Build from GitHub > Android > production > Confirm
+
+لا تبدأ Build قبل اكتمال Commit الجديد.
